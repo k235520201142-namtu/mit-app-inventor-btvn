@@ -72,8 +72,8 @@
   when btnInfoTacGia.Click do
       open another screen (screenName: "Screen2_TacGia")
   ```
-![Screen1 Designer](images/01_screen1_designer.png)
-![Screen1 Blocks](images/02_screen1_blocks.png)
+![Screen1 Designer](images/1_screen1_designer.png)
+![Screen1 Blocks](images/2_screen1_blocks.png)
 
 #### Màn hình 2: `Screen2_TacGia` (Thông tin tác giả)
 - Thành phần: `lblTieuDeTacGia`, `lblThongTin`, `btnQuayLai`.
@@ -82,8 +82,8 @@
   when btnQuayLai.Click do
       close screen
   ```
-![Screen2_TacGia Designer](images/03_screen2_designer.png)
-![Screen2_TacGia Blocks](images/04_screen2_blocks.png)
+![Screen2_TacGia Designer](images/3_screen2_designer.png)
+![Screen2_TacGia Blocks](images/4_screen2_blocks.png)
 
 #### Màn hình 3: `Screen3_GiaiToan` (Giải phương trình $ax + b = 0$)
 - Thành phần: `lblHuongDan`, `txtA`, `txtB`, `btnGiai`, `btnXoa`, `lblTieuDeKQ`, `lblKetQua`, `btnVeTrangChu`.
@@ -108,8 +108,8 @@
   when btnVeTrangChu.Click do
       close screen
   ```
-![Screen3_GiaiToan Designer](images/05_screen3_designer.png)
-![Screen3_GiaiToan Blocks](images/06_screen3_blocks.png)
+![Screen3_GiaiToan Designer](images/5_screen3_designer.png)
+![Screen3_GiaiToan Blocks](images/6_screen3_blocks.png)
 
 ---
 
@@ -117,7 +117,7 @@
 
 Trên thanh menu MIT App Inventor, chọn **Build** $\rightarrow$ **Android App (.apk)**. Sau khi biên dịch xong (~30 giây), hệ thống trả về **2 thứ**: nút **Download .apk now** và một **mã QR**.
 
-![Kết quả Build APK và mã QR](images/07_build_apk_qr.png)
+![Kết quả Build APK và mã QR](images/7_build_apk_qr.png)
 
 ### 3.1. File APK dùng để làm gì?
 - **APK (Android Package Kit)** là file cài đặt trọn gói của ứng dụng Android.
@@ -145,8 +145,6 @@ Trên thanh menu MIT App Inventor, chọn **Build** $\rightarrow$ **Android App 
 3. Nếu hiện cảnh báo Google Play Protect, chọn **Chi tiết khác (More details)** $\rightarrow$ **Vẫn cài đặt (Install anyway)**.
 4. Bấm **Cài đặt (Install)** $\rightarrow$ **Mở (Open)** để chạy thử.
 
-![Cài đặt APK trên điện thoại Android thật](images/11_phone_install.png)
-
 ---
 
 ## Phần 5: Thành quả chạy thực tế & Kiểm thử
@@ -156,12 +154,12 @@ Trên thanh menu MIT App Inventor, chọn **Build** $\rightarrow$ **Android App 
 #### Trên máy ảo Android (Emulator)
 | Màn hình chính (`Screen1`) | Thông tin tác giả (`Screen2_TacGia`) | Giải toán (`Screen3_GiaiToan`) |
 |---|---|---|
-| ![Emulator Screen1](images/08_emulator_screen1.png) | ![Emulator Screen2](images/09_emulator_screen2.png) | ![Emulator Screen3](images/10_emulator_screen3.png) |
+| ![Emulator Screen1](images/8_emulator_screen1.png) | ![Emulator Screen2](images/9_emulator_screen2.png) | ![Emulator Screen3](images/10_emulator_screen3.png) |
 
 #### Trên điện thoại Android thật
 | Màn hình chính (`Screen1`) | Thông tin tác giả (`Screen2_TacGia`) | Giải toán (`Screen3_GiaiToan`) |
 |---|---|---|
-| ![Phone Screen1](images/12_phone_screen1.png) | ![Phone Screen2](images/13_phone_screen2.png) | ![Phone Screen3](images/14_phone_screen3.png) |
+| ![Phone Screen1](images/11_phone_screen1.jpg) | ![Phone Screen2](images/12_phone_screen2.jpg) | ![Phone Screen3](images/13_phone_screen3.jpg) |
 
 ### 5.2. Kịch bản kiểm thử (Test Cases)
 | STT | Màn hình | Thao tác người dùng | Kết quả mong đợi | Kết quả thực tế | Đánh giá |
@@ -183,7 +181,7 @@ Trên thanh menu MIT App Inventor, chọn **Build** $\rightarrow$ **Android App 
 Repository mặc định đã cấu hình cho tài khoản `k235520201142-namtu`:
 - URL: `https://github.com/k235520201142-namtu/mit-app-inventor-btvn.git`
 
-Sau khi bạn build thêm `GiaiPhuongTrinhBacNhat.apk` và lưu 14 ảnh minh chứng vào thư mục `images/`, chỉ cần mở PowerShell tại thư mục này và chạy:
+Sau khi bạn build thêm `GiaiPhuongTrinhBacNhat.apk` và lưu 13 ảnh minh chứng vào thư mục `images/`, chỉ cần mở PowerShell tại thư mục này và chạy:
 ```powershell
 .\push_github.ps1
 ```

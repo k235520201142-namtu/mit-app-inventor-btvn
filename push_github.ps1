@@ -1,4 +1,4 @@
-﻿# push_github.ps1 — Tool tự động Add, Commit và Push lên GitHub
+# push_github.ps1 — Tool tự động Add, Commit và Push lên GitHub
 param(
     [string]$RemoteUrl = "https://github.com/k235520201142-namtu/mit-app-inventor-btvn.git",
     [string]$CommitMessage = "",
